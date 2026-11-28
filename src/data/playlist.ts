@@ -130,22 +130,22 @@ https://v1.rdse.rest/dazn4
 https://v1.rdse.rest/dazn5
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN
-https://rdcanais.cc/espn
+https://sinalpublicoetv.vercel.app/?id=espn
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 2
-https://rdcanais.cc/espn2
+https://sinalpublicoetv.vercel.app/?id=espn2
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 3
-https://rdcanais.cc/espn3
+https://sinalpublicoetv.vercel.app/?id=espn3
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 4
-https://rdcanais.cc/espn4
+https://sinalpublicoetv.vercel.app/?id=espn4
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 5
-https://rdcanais.cc/espn5
+https://sinalpublicoetv.vercel.app/?id=espn5
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 6
-https://rdcanais.cc/espn6
+https://sinalpublicoetv.vercel.app/?id=espn6
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Fox Sports
 https://rdcanais.cc/foxsports
@@ -262,22 +262,22 @@ https://rdcanais.cc/tnt
 https://rdcanais.cc/tntseries
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Action
-https://rdcanais.cc/telecineaction
+https://sinalpublicoetv.vercel.app/?id=telecineaction
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Cult
-https://rdcanais.cc/telecinecult
+https://sinalpublicoetv.vercel.app/?id=telecinecult
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Fun
-https://rdcanais.cc/telecinefun
+https://sinalpublicoetv.vercel.app/?id=telecinefun
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Pipoca
-https://rdcanais.cc/telecinepipoca
+https://sinalpublicoetv.vercel.app/?id=telecinepipoca
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Premium
-https://rdcanais.cc/telecinepremium
+https://sinalpublicoetv.vercel.app/?id=telecinepremium
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Touch
-https://rdcanais.cc/telecinetouch
+https://sinalpublicoetv.vercel.app/?id=telecinetouch
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Studio Universal 
 https://rdcanais.cc/studiouniversal
