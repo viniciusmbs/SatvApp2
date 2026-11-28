@@ -25,7 +25,7 @@ https://rdcanais.cc/globosp
 https://rdcanais.cc/futura
 
 #EXTINF:-1 group-title="ABERTOS",Record MG
-https://rdcanais.cc/recordmg
+https://sinalpublicoetv.vercel.app/?id=recordmg
 
 #EXTINF:-1 group-title="ABERTOS",Record TV
 https://rdcanais.cc/record
