@@ -1,10 +1,9 @@
 export const m3uPlaylist = `#EXTM3U
 
 #EXTINF:-1 group-title="ABERTOS",Band
-https://rdcanais.run/bandsp
-
+https://rdcanais.run/band
 #EXTINF:-1 group-title="ABERTOS",Band SP
-https://rdcanais.run/bandsp
+https://rdcanais.run/band
 
 #EXTINF:-1 group-title="ABERTOS",INTEGRAÇÃO JUIZ DE FORA 
 http://tjtor8411.com:80/Osiel123/Felicidade321/72068.ts
