@@ -1,96 +1,96 @@
 export const m3uPlaylist = `#EXTM3U
 
 #EXTINF:-1 group-title="ABERTOS",Band
-https://rdcanais.run/band
+https://rdcanais.pro/band
 #EXTINF:-1 group-title="ABERTOS",Band SP
-https://rdcanais.run/band
+https://rdcanais.pro/band
 
 #EXTINF:-1 group-title="ABERTOS",INTEGRAÇÃO JUIZ DE FORA 
 http://tjtor8411.com:80/Osiel123/Felicidade321/72068.ts
 
 #EXTINF:-1 group-title="ABERTOS",Globo MG
-https://rdcanais.run/globomg
+https://rdcanais.pro/globomg
 
 #EXTINF:-1 group-title="ABERTOS",Globo ES
-https://rdcanais.run/globoes
+https://rdcanais.pro/globoes
 
 #EXTINF:-1 group-title="ABERTOS",Globo RJ
-https://rdcanais.run/globorj
+https://rdcanais.pro/globorj
 
 #EXTINF:-1 group-title="ABERTOS",Globo SP
-https://rdcanais.run/globosp
+https://rdcanais.pro/globosp
 
 #EXTINF:-1 group-title="ABERTOS",Futura
-https://rdcanais.run/futura
+https://rdcanais.pro/futura
 
 #EXTINF:-1 group-title="ABERTOS",Record MG
-https://rdcanais.run/recordmg
+https://rdcanais.pro/recordmg
 
 #EXTINF:-1 group-title="ABERTOS",Record TV
-https://rdcanais.run/record
+https://rdcanais.pro/record
 
 #EXTINF:-1 group-title="ABERTOS",Rede TV
-https://rdcanais.run/redetv
+https://rdcanais.pro/redetv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sbt-br.png" group-title="ABERTOS",SBT MG ALTEROSA 
 http://tjtor8411.com:80/Osiel123/Felicidade321/72621.ts
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/sbt-br.png" group-title="ABERTOS",SBT
-https://rdcanais.run/sbt
+https://rdcanais.pro/sbt
 
 #EXTINF:-1 group-title="ABERTOS",TV Brasil
-https://rdcanais.run/tvbrasil
+https://rdcanais.pro/tvbrasil
 
 #EXTINF:-1 group-title="ABERTOS",TV Cultura
 https://v1.rdse.rest/tvcultura
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Agro+
-https://rdcanais.run/agromais
+https://rdcanais.pro/agromais
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Animal Planet
-https://rdcanais.run/animalplanet
+https://rdcanais.pro/animalplanet
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Arte 1
-https://rdcanais.run/arte1
+https://rdcanais.pro/arte1
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Curta!
 https://v1.rdse.rest/curta
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Discovery Channel
-https://rdcanais.run/discoverychannel
+https://rdcanais.pro/discoverychannel
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Discovery H&H
-https://rdcanais.run/discoveryhh
+https://rdcanais.pro/discoveryhh
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Discovery Science
-https://rdcanais.run/discoveryscience
+https://rdcanais.pro/discoveryscience
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Discovery Theater
-https://rdcanais.run/discoverytheater
+https://rdcanais.pro/discoverytheater
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Discovery Turbo
-https://rdcanais.run/discoveryturbo
+https://rdcanais.pro/discoveryturbo
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Discovery World
-https://rdcanais.run/discoveryworld
+https://rdcanais.pro/discoveryworld
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Dog TV
-https://rdcanais.run/dogtv
+https://rdcanais.pro/dogtv
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Fish TV
 https://v1.rdse.rest/fishtv
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Food Network
-https://rdcanais.run/foodnetwork
+https://rdcanais.pro/foodnetwork
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",HGTV
-https://rdcanais.run/hgtv
+https://rdcanais.pro/hgtv
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",History 2
-https://rdcanais.run/history2
+https://rdcanais.pro/history2
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",History Channel
-https://rdcanais.run/history
+https://rdcanais.pro/history
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Investigação Discovery
 https://v2.rdse.site/discoveryid
@@ -102,16 +102,16 @@ http://up.kiwi/351921603109/34939156/1260706.ts
 http://up.kiwi/351921603109/34939156/1260707.ts
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",TLC
-https://rdcanais.run/tlc
+https://rdcanais.pro/tlc
 
 #EXTINF:-1 group-title="DOCUMENTÁRIOS",Travel Box Brasil
 http://up.kiwi/351921603109/34939156/1320.ts
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Band Sports
-https://rdcanais.run/bandsports
+https://rdcanais.pro/bandsports
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Combate
-https://rdcanais.run/combate
+https://rdcanais.pro/combate
 
 #EXTINF:-1 group-title="ESPORTES & PPV",DAZN
 https://v1.rdse.rest/dazn
@@ -129,52 +129,52 @@ https://v1.rdse.rest/dazn4
 https://v1.rdse.rest/dazn5
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN
-https://rdcanais.run/espn
+https://rdcanais.pro/espn
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 2
-https://rdcanais.run/espn2
+https://rdcanais.pro/espn2
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 3
-https://rdcanais.run/espn3
+https://rdcanais.pro/espn3
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 4
-https://rdcanais.run/espn4
+https://rdcanais.pro/espn4
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 5
-https://rdcanais.run/espn5
+https://rdcanais.pro/espn5
 
 #EXTINF:-1 group-title="ESPORTES & PPV",ESPN 6
-https://rdcanais.run/espn6
+https://rdcanais.pro/espn6
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Fox Sports
-https://rdcanais.run/foxsports
+https://rdcanais.pro/foxsports
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Fox Sports 2
-https://rdcanais.run/foxsports2
+https://rdcanais.pro/foxsports2
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Premiere
-https://rdcanais.run/premiere
+https://rdcanais.pro/premiere
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Premiere 2
-https://rdcanais.run/premiere2
+https://rdcanais.pro/premiere2
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Premiere 3
-https://rdcanais.run/premiere3
+https://rdcanais.pro/premiere3
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Premiere 4
-https://rdcanais.run/premiere4
+https://rdcanais.pro/premiere4
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Premiere 5
-https://rdcanais.run/premiere5
+https://rdcanais.pro/premiere5
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Premiere 6
-https://rdcanais.run/premiere6
+https://rdcanais.pro/premiere6
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Premiere 7
-https://rdcanais.run/premiere7
+https://rdcanais.pro/premiere7
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Premiere Clubes
-https://rdcanais.run/premiereclubes
+https://rdcanais.pro/premiereclubes
 
 #EXTINF:-1 group-title="ESPORTES & PPV",SportTV
 https://v1.rdse.rest/sporttv
@@ -195,103 +195,103 @@ https://v1.rdse.rest/sporttv5
 https://v1.rdse.rest/sporttv6
 
 #EXTINF:-1 group-title="ESPORTES & PPV",Off
-https://rdcanais.run/canaloff
+https://rdcanais.pro/canaloff
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",A&E
-https://rdcanais.run/ae
+https://rdcanais.pro/ae
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",AMC
-https://rdcanais.run/amc
+https://rdcanais.pro/amc
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Art 1
-https://rdcanais.run/arte1
+https://rdcanais.pro/arte1
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",AXN
-https://rdcanais.run/axn
+https://rdcanais.pro/axn
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Canal Brasil
-https://rdcanais.run/canalbrasil
+https://rdcanais.pro/canalbrasil
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Cinemax
-https://rdcanais.run/cinemax
+https://rdcanais.pro/cinemax
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",HBO
-https://rdcanais.run/hbo
+https://rdcanais.pro/hbo
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",HBO 2
-https://rdcanais.run/hbo2
+https://rdcanais.pro/hbo2
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",HBO Family
-https://rdcanais.run/hbofamily
+https://rdcanais.pro/hbofamily
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",HBO Mundi
-https://rdcanais.run/hbomundi
+https://rdcanais.pro/hbomundi
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",HBO Plus
-https://rdcanais.run/hboplus
+https://rdcanais.pro/hboplus
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",HBO Pop
-https://rdcanais.run/hbopop
+https://rdcanais.pro/hbopop
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",HBO Signature
 https://v1.rdse.rest/hbosignature
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",HBO Xtreme
-https://rdcanais.run/hboxtreme
+https://rdcanais.pro/hboxtreme
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Megapix
-https://rdcanais.run/megapix
+https://rdcanais.pro/megapix
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Paramount
 http://up.kiwi/351921603109/34939156/829.ts
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Sony Channel
-https://rdcanais.run/sonychannel
+https://rdcanais.pro/sonychannel
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Space
-https://rdcanais.run/space
+https://rdcanais.pro/space
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",TCM
-https://rdcanais.run/tcm
+https://rdcanais.pro/tcm
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",TNT
-https://rdcanais.run/tnt
+https://rdcanais.pro/tnt
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",TNT Series
-https://rdcanais.run/tntseries
+https://rdcanais.pro/tntseries
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Action
-https://rdcanais.run/telecineaction
+https://rdcanais.pro/telecineaction
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Cult
-https://rdcanais.run/telecinecult
+https://rdcanais.pro/telecinecult
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Fun
-https://rdcanais.run/telecinefun
+https://rdcanais.pro/telecinefun
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Pipoca
-https://rdcanais.run/telecinepipoca
+https://rdcanais.pro/telecinepipoca
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Premium
-https://rdcanais.run/telecinepremium
+https://rdcanais.pro/telecinepremium
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Telecine Touch
-https://rdcanais.run/telecinetouch
+https://rdcanais.pro/telecinetouch
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Studio Universal 
-https://rdcanais.run/studiouniversal
+https://rdcanais.pro/studiouniversal
 
 #EXTINF:-1 group-title="FILMES & SÉRIES",Warner Channel
-https://rdcanais.run/warnerchannel
+https://rdcanais.pro/warnerchannel
 
 #EXTINF:-1 group-title="INFANTIS",Cartoon Network
-https://rdcanais.run/cartoonnetwork
+https://rdcanais.pro/cartoonnetwork
 
 #EXTINF:-1 group-title="INFANTIS",Cartoonito
-https://rdcanais.run/cartoonito
+https://rdcanais.pro/cartoonito
 
 #EXTINF:-1 group-title="INFANTIS",Discovery Kids
-https://rdcanais.run/discoverykids
+https://rdcanais.pro/discoverykids
 
 #EXTINF:-1 group-title="INFANTIS",Disney Channel
 http://up.kiwi/351921603109/34939156/1260678.ts
@@ -300,10 +300,10 @@ http://up.kiwi/351921603109/34939156/1260678.ts
 http://up.kiwi/351921603109/34939156/1260679.ts
 
 #EXTINF:-1 group-title="INFANTIS",Gloob
-https://rdcanais.run/gloob
+https://rdcanais.pro/gloob
 
 #EXTINF:-1 group-title="INFANTIS",Gloobinho
-https://rdcanais.run/gloob
+https://rdcanais.pro/gloob
 
 #EXTINF:-1 group-title="INFANTIS",Nickelodeon
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
@@ -315,13 +315,13 @@ https://v1.rdse.rest/tooncast
 http://up.kiwi/351921603109/34939156/296384.ts
 
 #EXTINF:-1 group-title="INFANTIS",Zoomoo
-https://rdcanais.run/zoomoo
+https://rdcanais.pro/zoomoo
 
 #EXTINF:-1 group-title="MÚSICA",Bis
-https://rdcanais.run/bis
+https://rdcanais.pro/bis
 
 #EXTINF:-1 group-title="MÚSICA",MTV
-https://rdcanais.run/mtv
+https://rdcanais.pro/mtv
 
 #EXTINF:-1 group-title="MÚSICA",MTV Live
 https://v1.rdse.rest/mtv
@@ -330,31 +330,31 @@ https://v1.rdse.rest/mtv
 https://v1.rdse.rest/musicbox
 
 #EXTINF:-1 group-title="NOTÍCIAS",BandNews
-https://rdcanais.run/bandnews
+https://rdcanais.pro/bandnews
 
 #EXTINF:-1 group-title="NOTÍCIAS",CNN Brasil
-https://rdcanais.run/cnnbrasil
+https://rdcanais.pro/cnnbrasil
 
 #EXTINF:-1 group-title="NOTÍCIAS",GloboNews
-https://rdcanais.run/globonews
+https://rdcanais.pro/globonews
 
 #EXTINF:-1 group-title="NOTÍCIAS",Jovem Pan News
-https://rdcanais.run/jovempan
+https://rdcanais.pro/jovempan
 
 #EXTINF:-1 group-title="NOTÍCIAS",Record News
-https://rdcanais.run/recordnews
+https://rdcanais.pro/recordnews
 
 #EXTINF:-1 group-title="RELIGIOSOS",Canção Nova
-https://rdcanais.run/cancaonova
+https://rdcanais.pro/cancaonova
 
 #EXTINF:-1 group-title="RELIGIOSOS",Gospel Movies
-https://rdcanais.run/gospelmovies
+https://rdcanais.pro/gospelmovies
 
 #EXTINF:-1 group-title="RELIGIOSOS",Gospel Music
 https://stmv1.srvif.com/gmusic/gmusic/playlist.m3u8
 
 #EXTINF:-1 group-title="RELIGIOSOS",Novo Tempo
-https://rdcanais.run/novotempo
+https://rdcanais.pro/novotempo
 
 #EXTINF:-1 group-title="RELIGIOSOS",Rede Gospel
 https://v1.rdse.rest/redegospel
@@ -366,28 +366,28 @@ https://v1.rdse.rest/redeseculo21
 https://v1.rdse.rest/redesuper
 
 #EXTINF:-1 group-title="RELIGIOSOS",Rede Vida
-https://rdcanais.run/redevida
+https://rdcanais.pro/redevida
 
 #EXTINF:-1 group-title="RELIGIOSOS",TV Aparecida
-https://rdcanais.run/aparecida
+https://rdcanais.pro/aparecida
 
 #EXTINF:-1 group-title="RELIGIOSOS",TV Pai Eterno
-https://rdcanais.run/tvpaieerno
+https://rdcanais.pro/tvpaieerno
 
 #EXTINF:-1 group-title="VARIEDADES",Comedy Central
-https://rdcanais.run/comedycentral
+https://rdcanais.pro/comedycentral
 
 #EXTINF:-1 group-title="VARIEDADES",E!
-https://rdcanais.run/ei
+https://rdcanais.pro/ei
 
 #EXTINF:-1 group-title="VARIEDADES",GNT
-https://rdcanais.run/gnt
+https://rdcanais.pro/gnt
 
 #EXTINF:-1 group-title="VARIEDADES",Multishow
-https://rdcanais.run/multishow
+https://rdcanais.pro/multishow
 
 #EXTINF:-1 group-title="VARIEDADES",TNT Novelas
-https://rdcanais.run/tntnovelas
+https://rdcanais.pro/tntnovelas
 
 #EXTINF:-1 group-title="VARIEDADES",Viva
 https://v1.rdse.rest/globoplaynovelas
